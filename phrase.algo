@@ -1,0 +1,18 @@
+ALGORITHM characters
+VAR 
+    ch:CHAR;
+    v,w,l:INTEGER:=0;
+BEGIN
+    read(ch)
+    WHILE NOT (ch<>".") DO
+        l:=l+1
+        IF (ch=" ") THEN 
+            w:=w+1
+        END_IF
+        IF (ch[i]=[a,o,u,e,i,y]) THEN 
+            v:=v+1
+        END_IF
+    END_WHILE
+    Write(w+1)
+    Write(v)
+END        
